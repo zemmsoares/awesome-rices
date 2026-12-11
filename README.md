@@ -104,6 +104,7 @@
     - [Narmis-E](#narmis-e-1)
     - [ozwaldorf](#ozwaldorf)
     - [prasanthrangan](#prasanthrangan)
+    - [psycocodes](#psycocodes)
     - [qxb3](#qxb3)
     - [shub39](#shub39)
     - [Sly-Harvey](#sly-harvey)
@@ -582,6 +583,10 @@
 [![prasanthrangan](https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/theme_maura_1.png)](https://github.com/prasanthrangan/hyprdots)
 [![prasanthrangan](https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/theme_graph_1.png)](https://github.com/prasanthrangan/hyprdots)
 [![prasanthrangan](https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/theme_cedge_1.png)](https://github.com/prasanthrangan/hyprdots)
+
+### [psycocodes](https://github.com/psycocodes/yet-another-dynamic-island)
+
+[![psycocodes](https://raw.githubusercontent.com/psycocodes/yet-another-dynamic-island/main/docs/screenshot.png)](https://github.com/psycocodes/yet-another-dynamic-island)
 
 ### [qxb3](https://github.com/qxb3/gruvbox.hypr)
 
