@@ -447,6 +447,11 @@
 [![GabrielTenma](https://raw.githubusercontent.com/GabrielTenma/dotfiles-gnm/theme-graphitedark/.assets/desktop-1.png)](https://github.com/GabrielTenma/dotfiles-gnm)
 [![GabrielTenma](https://raw.githubusercontent.com/GabrielTenma/dotfiles-gnm/theme-graphitedark/.assets/desktop-2.png)](https://github.com/GabrielTenma/dotfiles-gnm)
 
+### [Kashyap-001](https://github.com/Kashyap-001/ubuntu-frosted-glass)
+
+[![Kashyap-001](https://github.com/Kashyap-001/ubuntu-frosted-glass/raw/main/screenshots/desktop.jpg)](https://github.com/Kashyap-001/ubuntu-frosted-glass)
+[![Kashyap-001](https://github.com/Kashyap-001/ubuntu-frosted-glass/raw/main/screenshots/search.jpg)](https://github.com/Kashyap-001/ubuntu-frosted-glass)
+
 ### [NeuronSooup](https://github.com/NeuronSooup/Gnome-topbar-le-dots)
 
 [![NeuronSooup](https://private-user-images.githubusercontent.com/97825131/239669533-bc21f274-34dd-4260-8b03-42f4461da8d1.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDkxNDE3MDEsIm5iZiI6MTc0OTE0MTQwMSwicGF0aCI6Ii85NzgyNTEzMS8yMzk2Njk1MzMtYmMyMWYyNzQtMzRkZC00MjYwLThiMDMtNDJmNDQ2MWRhOGQxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA2MDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNjA1VDE2MzY0MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWEwZGJkYTAwNGE2ODYwMTY2OTViZjhiZmFlYmYwNjVmMzg0YTIxYjJiMWE0YWQ0ZDFmOTkwZGYyMjdkNGNlOGYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.86YxdfLa9WSKj3yG0yEENgy4avU1DiGUMsRQvVBlghU)](https://github.com/NeuronSooup/Gnome-topbar-le-dots)
