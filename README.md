@@ -95,6 +95,7 @@
     - [debuggyo](#debuggyo)
     - [dragoshr1234](#dragoshr1234)
     - [end-4](#end-4)
+    - [gerolheld](#gerolheld)
     - [HeinzDev](#heinzdev)
     - [justinlime](#justinlime)
     - [Knightfall01](#knightfall01)
@@ -533,6 +534,11 @@
 [![end-4](https://end-4.github.io/dots-hyprland-wiki/screenshots/n-k.1.png)](https://github.com/end-4/dots-hyprland/)
 [![end-4](https://end-4.github.io/dots-hyprland-wiki/screenshots/hybrid.1.png)](https://github.com/end-4/dots-hyprland/)
 [![end-4](https://end-4.github.io/dots-hyprland-wiki/screenshots/windoes.1.png)](https://github.com/end-4/dots-hyprland/)
+
+### [gerolheld](https://github.com/gerolheld/tacto)
+
+[![gerolheld](https://github.com/gerolheld/tacto/raw/main/docs/img/en-desktop.webp)](https://github.com/gerolheld/tacto)
+[![gerolheld](https://github.com/gerolheld/tacto/raw/main/docs/img/en-clay.webp)](https://github.com/gerolheld/tacto)
 
 ### [HeinzDev](https://github.com/HeinzDev/Hyprland-dotfiles)
 
